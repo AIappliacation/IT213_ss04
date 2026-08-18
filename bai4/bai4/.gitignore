@@ -1,0 +1,24 @@
+# Maven
+**/target/
+**/.mvn/
+
+# Gradle
+**/build/
+**/.gradle/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Environment / secrets
+.env
+.env.*
+application-local.properties
+application-secret.properties
+*.key
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
